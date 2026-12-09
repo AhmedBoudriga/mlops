@@ -15,7 +15,7 @@ flavors:
     skops_trusted_types: null
 mlflow_version: 3.17.1
 model_id: null
-model_size_bytes: 148447
-model_uuid: 971f86ed93684559b518bbc6b977b617
+model_size_bytes: 234309
+model_uuid: 28b79590f4424ecd9c1e862167c501db
 prompts: null
-utc_time_created: '2026-11-11 10:46:02.918169'
+utc_time_created: '2026-12-09 10:50:06.836614'
