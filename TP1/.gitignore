@@ -43,3 +43,4 @@ anaconda_projects/
 .idea/
 .DS_Store
 Thumbs.db
+model/
